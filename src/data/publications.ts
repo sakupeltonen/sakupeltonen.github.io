@@ -47,6 +47,7 @@ export const publications: Publication[] = [
     imageHeight: 761,
     imageLayout: "sat-aug",
     links: [
+      { label: "Paper", href: "https://arxiv.org/abs/2612.02804v1" },
       { label: "BibTeX", href: "https://disco.ethz.ch/publications/5297/bibtex" },
     ],
   },
@@ -95,6 +96,7 @@ export const publications: Publication[] = [
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2610.18164" },
       { label: "Poster", href: "/posters/random-probing.pdf" },
+      { label: "Code", href: "https://github.com/hcagri/DIAL" },
       { label: "BibTeX", href: "https://disco.ethz.ch/publications/5284/bibtex" },
     ],
   },
